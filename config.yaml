@@ -1,0 +1,13 @@
+# Test Configuration for PHY Validation
+instrument:
+  name: "FPGA_Wireless_Transceiver"
+  id: "FPGA-001"
+
+sweep_params:
+  modulation: "QPSK"
+  snr_start: 0
+  snr_end: 12
+  snr_step: 1
+
+thresholds:
+  ber_margin: 1.2  # Allowed 20% deviation from theory
